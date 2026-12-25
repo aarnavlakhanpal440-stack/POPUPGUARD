@@ -13,3 +13,14 @@ A lightweight Manifest V3 browser extension for Chrome and Edge that blocks intr
 2. Open Chrome or Edge and navigate to `chrome://extensions` (or `edge://extensions`).
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the `popup-guard-extension` folder.
+
+
+
+🎄 HAPPY CHRISTMAS TO EVERYBODY! 🎅✨
+
+A new update for POPUPGUARD is coming soon — we're working hard behind the scenes to make it even better! 🚀
+
+Thank you so much for your patience and support! ❤️
+
+With love,
+The POPUPGUARD Team 💚🛡️
